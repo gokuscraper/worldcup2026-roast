@@ -18,6 +18,12 @@
 
 World Cup 26 照妖镜自动从 ESPN 和 CCTV 接口抓取比赛数据（阵容、事件、统计），然后用毒舌提示词喂给大语言模型。结果是一份包含 15 张卡片的报告，涵盖战术分析到搭讪语录，全部设计成适合截图分享的格式。
 
+## 截图展示
+
+| 比赛概要 | 分析(上) | 分析(中) | 分析(下) |
+|---|---|---|---|
+| ![summary](case/South_Korea_vs_Czechia_summary.png) | ![analysis a](case/South_Korea_vs_Czechia_analysis_a.png) | ![analysis b](case/South_Korea_vs_Czechia_analysis_b.png) | ![analysis c](case/South_Korea_vs_Czechia_analysis_c.png) |
+
 ## 功能
 
 - **自动 ID 发现** — CCTV 比赛 ID 通过 `season_game_list` 接口自动解析，无需手动映射。

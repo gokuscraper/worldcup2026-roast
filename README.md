@@ -18,6 +18,12 @@
 
 World Cup 2026 Roast automatically fetches match data (lineups, events, stats) from ESPN and CCTV APIs, then feeds it to a large language model with a savage roast prompt. The result is a 15‑card report covering everything from tactical breakdowns to pickup lines — all designed to be screenshot and shared.
 
+## Screenshots
+
+| Match Summary | Analysis A | Analysis B | Analysis C |
+|---|---|---|---|
+| ![summary](case/South_Korea_vs_Czechia_summary.png) | ![analysis a](case/South_Korea_vs_Czechia_analysis_a.png) | ![analysis b](case/South_Korea_vs_Czechia_analysis_b.png) | ![analysis c](case/South_Korea_vs_Czechia_analysis_c.png) |
+
 ## Features
 
 - **Auto‑discovery** — CCTV match IDs are resolved automatically via the `season_game_list` API; no manual mapping needed.
