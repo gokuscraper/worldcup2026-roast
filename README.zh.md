@@ -22,7 +22,7 @@ World Cup 26 照妖镜自动从 ESPN 和 CCTV 接口抓取比赛数据（阵容�
 
 | 比分牌 + 数据 | 分析卡片 |
 |---|---|
-| ![summary](case/South_Korea_vs_Czechia_summary.png) | ![analysis a](case/South_Korea_vs_Czechia_analysis_a.png) |
+| ![summary](case/cn/墨西哥_vs_南非_summary.png) | ![analysis a](case/cn/墨西哥_vs_南非_analysis_a.png) |
 
 ## 功能
 
