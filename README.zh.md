@@ -20,9 +20,9 @@ World Cup 26 照妖镜自动从 ESPN 和 CCTV 接口抓取比赛数据（阵容�
 
 ## 截图展示
 
-| 比赛概要 | 分析(上) | 分析(中) | 分析(下) |
-|---|---|---|---|
-| ![summary](case/South_Korea_vs_Czechia_summary.png) | ![analysis a](case/South_Korea_vs_Czechia_analysis_a.png) | ![analysis b](case/South_Korea_vs_Czechia_analysis_b.png) | ![analysis c](case/South_Korea_vs_Czechia_analysis_c.png) |
+| 比分牌 + 数据 | 分析卡片 |
+|---|---|
+| ![summary](case/South_Korea_vs_Czechia_summary.png) | ![analysis a](case/South_Korea_vs_Czechia_analysis_a.png) |
 
 ## 功能
 

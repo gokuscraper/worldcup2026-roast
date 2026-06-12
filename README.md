@@ -20,9 +20,9 @@ World Cup 2026 Roast automatically fetches match data (lineups, events, stats) f
 
 ## Screenshots
 
-| Match Summary | Analysis A | Analysis B | Analysis C |
-|---|---|---|---|
-| ![summary](case/South_Korea_vs_Czechia_summary.png) | ![analysis a](case/South_Korea_vs_Czechia_analysis_a.png) | ![analysis b](case/South_Korea_vs_Czechia_analysis_b.png) | ![analysis c](case/South_Korea_vs_Czechia_analysis_c.png) |
+| Summary & Stats | Analysis Cards |
+|---|---|
+| ![summary](case/South_Korea_vs_Czechia_summary.png) | ![analysis a](case/South_Korea_vs_Czechia_analysis_a.png) |
 
 ## Features
 
