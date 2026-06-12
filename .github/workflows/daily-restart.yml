@@ -3,7 +3,7 @@ name: Daily Restart
 on:
   schedule:
     # 每天北京时间 06:08 执行（UTC 时间 22:08）
-    - cron: '8 22 * * *'
+    - cron: '0 10 * * *'
   workflow_dispatch:  # 允许手动触发
 
 jobs:
